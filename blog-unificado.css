@@ -1,0 +1,289 @@
+/* ============================================================
+   BLOG – LAYOUT GERAL E CONTAINERS
+   ============================================================ */
+
+/* Containers principais de conteúdo de blog */
+.conteudo-blog,
+.conteudo-blog-mitos,
+.conteudo-blog-duvidas {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Blocos de artigo (caixa branca com sombra) */
+.artigo,
+.artigo-blog,
+.artigo-mitos,
+.artigo-duvidas {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos de seções internas dentro dos artigos */
+.titulo-artigo,
+.titulo-artigo-blog,
+.titulo-artigo-mitos,
+.titulo-artigo-duvidas {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #b32634;
+    font-size: 1.3rem;
+}
+
+
+/* ============================================================
+   BANNERS / HERO DAS PÁGINAS
+   ============================================================ */
+
+/* Banners superiores de cada página de conteúdo */
+.banner-blog,
+.banner-mitos,
+.banner-pos,
+.banner-duvidas {
+    background: #ffe7ea;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.banner-blog h2,
+.banner-mitos h2,
+.banner-pos h2,
+.banner-duvidas h2 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.banner-blog p,
+.banner-mitos p,
+.banner-pos p,
+.banner-duvidas p {
+    color: #555555;
+}
+
+
+/* ============================================================
+   BOTÕES / CARDS / LISTAS GENÉRICAS
+   ============================================================ */
+
+/* Botões genéricos de voltar / navegação */
+.btn-voltar,
+.btn-voltar-mitos,
+.btn-voltar-blog,
+.btn-voltar-duvidas {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 18px;
+    background: #d55159;
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Cards genéricos em colunas (usados em várias páginas) */
+.card,
+.card-pos {
+    flex: 1;
+    min-width: 180px;
+    padding: 15px;
+    background: #f7e4e6;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card h3,
+.card-pos h3 {
+    margin-bottom: 8px;
+    color: #b32634;
+}
+
+/* Listas em geral (impedimentos, recomendações, etc.) */
+.lista-impedimentos li,
+.lista-recomendacoes li,
+.lista-recomendacoes-pos li {
+    margin-bottom: 8px;
+}
+
+
+/* ============================================================
+   CABEÇALHOS ESPECÍFICOS DAS PÁGINAS
+   ============================================================ */
+
+/* Faixa colorida do topo de cada página de conteúdo */
+.header-criterios,
+.header-mitos,
+.header-pos,
+.header-preparacao,
+.header-duvidas {
+    padding: 25px;
+    background: #f28b92;
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* ============================================================
+   CRITÉRIOS PARA DOAR
+   ============================================================ */
+
+/* Linha de cards com critérios (flex responsivo) */
+.cards-criterios,
+.cards-preparacao,
+.cards-cuidado {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* Caixa de destaque com fundo diferente */
+.box-destaque {
+    margin: 25px 0;
+    padding: 15px;
+    background: #fbc6cb;
+    border-radius: 12px;
+}
+
+.box-destaque h3 {
+    margin-bottom: 10px;
+    color: #8b0000;
+}
+
+
+/* ============================================================
+   MITOS E VERDADES
+   ============================================================ */
+
+/* Container que empilha os cartões de mito/verdade em coluna */
+.lista-mitos-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Card de cada mito/verdade */
+.mito-card {
+    padding: 20px;
+    background: #f7e4e6;
+    border-radius: 12px;
+    /* Borda lateral para reforçar a identidade visual */
+    border-left: 5px solid #b32634;
+}
+
+/* Tagzinha que indica se é mito/verdadeiro etc. */
+.tag {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Tag quando for VERDADEIRO */
+.tag.verdadeiro {
+    background: #d6ffd6;
+    color: #006400;
+}
+
+/* Tag quando for FALSO */
+.tag.falso {
+    background: #ffd4d4;
+    color: #8b0000;
+}
+
+/* Versão de veredito (pode ser usada em conjunto com .tag) */
+.veredito.falso {
+    background: #ffb5b5;
+    color: #8b0000;
+    font-size: larger;
+}
+
+.veredito.verdadeiro {
+    background: #c4ffc4;
+    color: #006400;
+}
+
+
+/* ============================================================
+   PREPARAÇÃO PRÉ-DOAÇÃO
+   ============================================================ */
+
+/* (Cards reutilizam .cards-preparacao já agrupado acima) */
+
+
+/* ============================================================
+   CUIDADOS PÓS-DOAÇÃO
+   ============================================================ */
+
+/* Cards de cuidados pós-doação reutilizam .cards-cuidado já agrupado */
+
+/* Caixa de alerta maior para recomendações críticas no pós-doação */
+.box-alerta-pos {
+    margin: 25px 0;
+    padding: 15px;
+    background: #ffcccc;
+    border-left: 6px solid #b30000;
+    border-radius: 8px;
+}
+
+.box-alerta-pos h3 {
+    margin-bottom: 10px;
+    color: #8b0000;
+}
+
+
+/* ============================================================
+   FAQ – TIRE SUAS DÚVIDAS
+   ============================================================ */
+
+/* Container de perguntas – em grid para organizar as cards */
+.faq-container {
+    margin-top: 20px;
+    display: grid;
+    gap: 12px;
+}
+
+/* Card individual de pergunta/resposta */
+.faq-card {
+    padding: 20px;
+    background: #f7e4e6;
+    border-radius: 12px;
+}
+
+.faq-card h3 {
+    margin-bottom: 10px;
+    color: #b32634;
+}
+
+.faq-card p {
+    color: #333333;
+}
+
+
+/* ============================================================
+   RESPONSIVIDADE (MOBILE-FIRST)
+   ============================================================ */
+
+@media (min-width: 800px) {
+
+    /* Banners – títulos maiores em telas grandes */
+    .banner-blog h2,
+    .banner-mitos h2,
+    .banner-pos h2,
+    .banner-duvidas h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Cards – largura mínima maior em telas largas */
+    .card,
+    .card-pos {
+        min-width: 200px;
+    }
+}
